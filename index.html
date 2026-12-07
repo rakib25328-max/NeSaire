@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4ef">
+  <meta name="description" content="NeSaire — thoughtful handmade stationery, personalized gifts and beautiful keepsakes.">
+  <title>NeSaire | Make Every Moment Special</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement" data-en="A little something made with love — explore NeSaire" data-bn="ভালোবাসায় তৈরি ছোট্ট কিছু — ঘুরে দেখুন NeSaire">A little something made with love — explore NeSaire</div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="NeSaire home">
+      <span class="brand-mark">N</span>
+      <span><strong>NeSaire</strong><small data-en="THOUGHTFUL LITTLE THINGS" data-bn="ভালোবাসার ছোট্ট আয়োজন">THOUGHTFUL LITTLE THINGS</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#home" data-en="Home" data-bn="হোম">Home</a>
+      <a href="#shop" data-en="Shop" data-bn="শপ">Shop</a>
+      <a href="#story" data-en="Our Story" data-bn="আমাদের গল্প">Our Story</a>
+      <a href="#contact" data-en="Contact" data-bn="যোগাযোগ">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="languageToggle" type="button" aria-label="Switch language">বাংলা</button>
+      <button class="cart-button" id="openCart" type="button"><span data-en="Bag" data-bn="ব্যাগ">Bag</span><span class="cart-count" id="cartCount">0</span></button>
+      <button class="menu-button" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-en="MADE TO MAKE YOU SMILE" data-bn="আপনার মুখে হাসি ফোটাতে তৈরি">MADE TO MAKE YOU SMILE</p>
+        <h1 data-en="Little things.<br><em>Lasting feelings.</em>" data-bn="ছোট্ট আয়োজন।<br><em>সারাজীবনের অনুভূতি।</em>">Little things.<br><em>Lasting feelings.</em></h1>
+        <p class="hero-text" data-en="Discover thoughtful stationery and personalized keepsakes, made to turn everyday moments into something memorable." data-bn="সাধারণ মুহূর্তকে স্মরণীয় করে তুলতে খুঁজে নিন যত্নে তৈরি স্টেশনারি ও পছন্দমতো উপহার।">Discover thoughtful stationery and personalized keepsakes, made to turn everyday moments into something memorable.</p>
+        <a class="button button-dark" href="#shop"><span data-en="Explore collection" data-bn="কালেকশন দেখুন">Explore collection</span><span>↗</span></a>
+        <div class="hero-note"><span class="note-line"></span><span data-en="Thoughtfully created in Bangladesh" data-bn="বাংলাদেশে যত্নসহকারে তৈরি">Thoughtfully created in Bangladesh</span></div>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="floating-card"><span>♡</span><p data-en="A personal touch<br>for every occasion" data-bn="প্রতিটি আয়োজনে<br>একটু ব্যক্তিগত ছোঁয়া">A personal touch<br>for every occasion</p></div>
+        <div class="round-stamp">MADE<br>WITH<br>LOVE</div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><span>✦</span><p data-en="Made with care" data-bn="যত্নে তৈরি">Made with care</p></div>
+      <div><span>✦</span><p data-en="Personalized details" data-bn="নিজের পছন্দমতো">Personalized details</p></div>
+      <div><span>✦</span><p data-en="Delivery across Bangladesh" data-bn="সারা বাংলাদেশে ডেলিভারি">Delivery across Bangladesh</p></div>
+    </section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-en="THE NE SAIRE COLLECTION" data-bn="NeSaire কালেকশন">THE NE SAIRE COLLECTION</p><h2 data-en="Find your little something" data-bn="পছন্দের জিনিসটি খুঁজে নিন">Find your little something</h2></div>
+        <p data-en="Meaningful details, made for gifting, keeping and remembering." data-bn="উপহার, স্মৃতি আর ভালো লাগার জন্য অর্থবহ কিছু আয়োজন।">Meaningful details, made for gifting, keeping and remembering.</p>
+      </div>
+      <div class="filters" id="filters">
+        <button class="filter active" data-category="all" data-en="All items" data-bn="সব পণ্য">All items</button>
+        <button class="filter" data-category="letters" data-en="Letters & envelopes" data-bn="চিঠি ও খাম">Letters & envelopes</button>
+        <button class="filter" data-category="gifts" data-en="Personalized gifts" data-bn="কাস্টম উপহার">Personalized gifts</button>
+        <button class="filter" data-category="stationery" data-en="Stationery" data-bn="স্টেশনারি">Stationery</button>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="demo-note" data-en="Product photos, prices and availability are sample content. Update them with your real NeSaire catalogue before publishing." data-bn="পণ্যের ছবি, দাম ও প্রাপ্যতার তথ্য নমুনা হিসেবে দেওয়া হয়েছে। প্রকাশের আগে NeSaire-এর আসল তথ্য দিয়ে পরিবর্তন করুন।">Product photos, prices and availability are sample content. Update them with your real NeSaire catalogue before publishing.</p>
+    </section>
+
+    <section class="feature-band" id="story">
+      <div class="feature-photo"></div>
+      <div class="feature-copy">
+        <p class="eyebrow" data-en="A NOTE FROM NE SAIRE" data-bn="NeSaire-এর পক্ষ থেকে">A NOTE FROM NE SAIRE</p>
+        <h2 data-en="Some things are<br><em>better when personal.</em>" data-bn="কিছু অনুভূতি<br><em>নিজের মতো হলেই সুন্দর।</em>">Some things are<br><em>better when personal.</em></h2>
+        <p data-en="At NeSaire, we believe the smallest details can carry the biggest feelings. From handwritten-style letters to custom keepsakes, we create pieces that help you celebrate, connect and remember." data-bn="NeSaire বিশ্বাস করে, ছোট্ট একটি আয়োজনও অনেক বড় অনুভূতি প্রকাশ করতে পারে। চিঠি থেকে কাস্টম স্মারক—প্রিয় মুহূর্ত উদযাপন, সম্পর্ক আর স্মৃতি ধরে রাখতে আমরা তৈরি করি যত্নের সব আয়োজন।">At NeSaire, we believe the smallest details can carry the biggest feelings. From handwritten-style letters to custom keepsakes, we create pieces that help you celebrate, connect and remember.</p>
+        <a class="text-link" href="#contact"><span data-en="Get in touch" data-bn="যোগাযোগ করুন">Get in touch</span> ↗</a>
+      </div>
+    </section>
+
+    <section class="custom-order section-wrap">
+      <p class="eyebrow" data-en="MADE JUST FOR YOU" data-bn="শুধু আপনার জন্য">MADE JUST FOR YOU</p>
+      <h2 data-en="Have an idea in mind?" data-bn="মনে কোনো বিশেষ ভাবনা আছে?">Have an idea in mind?</h2>
+      <p data-en="Tell us what you are imagining. We love creating something personal." data-bn="আপনার ভাবনাটি আমাদের জানান। আপনার জন্য বিশেষ কিছু তৈরি করতে আমরা ভালোবাসি।">Tell us what you are imagining. We love creating something personal.</p>
+      <a class="button button-outline" href="#contact" data-en="Discuss a custom order" data-bn="কাস্টম অর্ডার নিয়ে কথা বলুন">Discuss a custom order</a>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="brand" href="#home"><span class="brand-mark">N</span><span><strong>NeSaire</strong><small>THOUGHTFUL LITTLE THINGS</small></span></a><p data-en="Thoughtful creations for life's meaningful moments." data-bn="জীবনের সুন্দর মুহূর্তগুলোর জন্য যত্নে তৈরি আয়োজন।">Thoughtful creations for life's meaningful moments.</p></div>
+      <div><h3 data-en="Explore" data-bn="ঘুরে দেখুন">Explore</h3><a href="#shop" data-en="Shop all" data-bn="সব পণ্য">Shop all</a><a href="#story" data-en="Our story" data-bn="আমাদের গল্প">Our story</a></div>
+      <div><h3 data-en="Say hello" data-bn="যোগাযোগ">Say hello</h3><a id="whatsappLink" href="#" target="_blank" rel="noopener">WhatsApp ↗</a><a id="facebookLink" href="#" target="_blank" rel="noopener">Facebook ↗</a><a id="instagramLink" href="#" target="_blank" rel="noopener">Instagram ↗</a></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> NeSaire. <span data-en="Made with care." data-bn="যত্নে তৈরি।">Made with care.</span></span><span data-en="Bangladesh" data-bn="বাংলাদেশ">Bangladesh</span></div>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <div class="cart-backdrop" id="closeCart"></div>
+    <aside class="cart-panel" aria-label="Shopping bag">
+      <div class="cart-head"><h2 data-en="Your bag" data-bn="আপনার ব্যাগ">Your bag</h2><button id="closeCartX" aria-label="Close cart">×</button></div>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-bottom"><div class="subtotal"><span data-en="Subtotal" data-bn="সর্বমোট">Subtotal</span><strong id="subtotal">৳0</strong></div><p data-en="Delivery charges will be confirmed when you order." data-bn="অর্ডারের সময় ডেলিভারি চার্জ নিশ্চিত করা হবে।">Delivery charges will be confirmed when you order.</p><button class="button button-dark checkout" id="checkout"><span data-en="Order via WhatsApp" data-bn="WhatsApp-এ অর্ডার করুন">Order via WhatsApp</span> ↗</button></div>
+    </aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
